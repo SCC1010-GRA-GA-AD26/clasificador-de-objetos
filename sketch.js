@@ -1,5 +1,5 @@
-// ===== CONFIGURACIÓN =====
-// Pega aquí la URL de tu modelo de Teachable Machine (debe terminar en "/")
+//CONFIGURACIÓN 
+
 const MODEL_URL = 'https://teachablemachine.withgoogle.com/models/edrcOOmUX/';
 
 let classifier;
